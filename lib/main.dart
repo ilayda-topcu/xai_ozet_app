@@ -60,15 +60,6 @@ class OzetSayfasi extends StatelessWidget {
             formul:
                 r'\xi(x)=\arg\min_{g\in G}\;\mathcal{L}(f,g,\pi_x)+\Omega(g)',
           ),
-          YontemKarti(
-            ad: 'Attention',
-            aciklama:
-                'Modelin hangi kelime veya tokenlara daha çok baktığını '
-                'gösterir.',
-            formul:
-                r'\mathrm{Attention}(Q,K,V)='
-                r'\mathrm{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V',
-          ),
         ],
       ),
     );
